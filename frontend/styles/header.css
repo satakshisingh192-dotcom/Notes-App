@@ -1,0 +1,141 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: black;
+}
+
+
+
+.header {
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 200;
+  position: sticky;
+  top: 0;
+  right: 0;
+  left: 0;
+  gap: 20px;
+}
+
+.top {
+  width: 100%;
+  display: flex;
+
+  justify-content: center;
+  background-color: black;
+}
+
+.h1 {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 40px;
+  color: pink;
+}
+
+
+
+.search-note-input {
+  width: 90%;
+  min-width: 0;
+  box-sizing: border-box;
+  flex: 1;
+  max-width: 500px;
+  padding: 10px;
+  border-style: double;
+  border-color: black;
+  border-radius: 20px;
+  font-size: 16px;
+  color: white;
+  background-color: purple;
+
+  margin-left: 60px;
+}
+
+.search-note-input::placeholder {
+  font-family: cursive;
+  color: black;
+  font-size: 16px;
+  flex: 1;
+}
+
+.middle {
+  display: flex;
+  flex-direction: row;
+  flex: 1;
+  align-items: center;
+  max-width: 500px;
+
+
+}
+
+.search-note-btn {
+  padding: 10px;
+
+  border-radius: 20px;
+  border: none;
+  background-color: bisque;
+  color: purple;
+  font-family: cursive;
+  transition: opacity 0.15s;
+}
+
+.search-note-btn:hover {
+  opacity: 0.8;
+}
+
+.search-note-btn:active {
+  opacity: 0.6;
+}
+
+.bottom {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+
+
+
+}
+
+.sort {
+  background-color: burlywood;
+  color: black;
+  font-family: cursive;
+  border-radius: 12px;
+  border: none;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 8px;
+  padding-right: 8px;
+
+}
+
+@media screen and (max-width:600px) {
+  .main-cont {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 90%;
+
+
+  }
+
+  .notes-container {
+    width: 100%;
+  }
+
+  .note {
+    width: 100%;
+    margin: 10px 0;
+
+  }
+
+  button,
+  select,
+  input {
+    max-width: 100%;
+  }
+}

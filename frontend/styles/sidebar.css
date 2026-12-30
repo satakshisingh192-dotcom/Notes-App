@@ -1,0 +1,138 @@
+.sidebar {
+  position: fixed;
+  top: 190px;
+  bottom: 0;
+  left: 0;
+  z-index: 100;
+  width: 180px;
+  background-color: #242424;
+  border-color: pink;
+  margin-bottom: 50px;
+
+}
+
+.sidebar-link:hover {
+  background-color: pink;
+}
+
+
+
+.allNotes {
+  margin-top: 20px;
+}
+
+.sidebar-link {
+
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-style: solid;
+  border-color: pink;
+
+  height: 130px;
+  transition: opacity 0.15s;
+}
+
+.sidebar-link:hover {
+  opacity: 0.8;
+}
+
+.sidebar-link:active {
+  opacity: 0.6;
+}
+
+.add {
+  padding: 15px 20px 15px 20px;
+  background-color: purple;
+  border: none;
+  color: palevioletred;
+  border-radius: 60px;
+  font-size: 18px;
+  position: relative;
+}
+
+.add:hover {
+  opacity: 0.8;
+}
+
+.add:active {
+  opacity: 0.6;
+}
+
+.tooltip {
+  font-family: roboto, arial;
+  position: absolute;
+  background-color: black;
+  color: pink;
+  padding: 4px 8px 4px 8px;
+  border-radius: 2px;
+  font-size: 12px;
+  bottom: -30px;
+  opacity: 0;
+  transition: opacity 0.15s;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.add:hover .tooltip {
+  opacity: 1;
+}
+
+#showALLNotes {
+  padding: 15px 20px 15px 20px;
+  border: none;
+  background-color: purple;
+  color: pink;
+  font-family: cursive;
+  border-radius: 60px;
+  font-size: 16px;
+}
+
+.showALLNotes:hover {
+  opacity: 0.8;
+}
+
+.showALLNotes:active {
+  opacity: 0.6;
+}
+
+.filter-category {
+  border: none;
+  padding: 20px;
+  text-align: center;
+  background-color: purple;
+  color: pink;
+  border: none;
+  border-radius: 60px;
+  font-family: cursive;
+  font-size: 16px;
+  transition: opacity 0.15s;
+}
+
+.filter-category:hover {
+  opacity: 0.8;
+}
+
+.filter-category:active {
+  opacity: 0.6;
+}
+
+#showFav {
+  background-color: purple;
+  border: none;
+  color: pink;
+  padding: 15px 20px 15px 20px;
+  border-radius: 60px;
+  font-family: cursive;
+  font-size: 18px;
+}
+
+#showFav:hover {
+  opacity: 0.8;
+}
+
+#showFav:active {
+  opacity: 0.6;
+}

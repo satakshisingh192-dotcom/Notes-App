@@ -1,0 +1,139 @@
+.edit-cont {
+  display: flex;
+  flex-direction: column;
+  width: 700px;
+  margin: 20px auto;
+  justify-content: center;
+  align-items: center;
+  border-style: groove;
+  padding: 20px;
+  gap: 20px;
+  border-color: pink;
+  border-radius: 20px;
+  border-style: dotted;
+  width: 90%;
+  max-width: 600px;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.title-cont {
+  display: flex;
+  gap: 30px;
+  width: 100%;
+
+}
+
+.des-cont {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+
+}
+
+.category-cont {
+  display: flex;
+  gap: 40px;
+  width: 100%;
+}
+
+.Edit-title-input {
+  width: 100%;
+  height: 40px;
+  background-color: black;
+  border-color: purple;
+  border-style: groove;
+  border-radius: 20px;
+  color: bisque;
+}
+
+.Edit-title-input::placeholder,
+.category-input::placeholder,
+.Edit-note-input::placeholder {
+  color: bisque;
+
+}
+
+.Edit-note-input {
+  width: 100%;
+  height: 80px;
+  background-color: black;
+  border-color: purple;
+  border-style: solid;
+  border-radius: 20px;
+  color: bisque;
+  padding: 10px;
+}
+
+.category-input {
+  width: 80%;
+  height: 40px;
+  background-color: black;
+  border-color: purple;
+  border-style: groove;
+  border-radius: 20px;
+  color: bisque;
+}
+
+.update-note-btn {
+  padding: 10px;
+  border-radius: 20px;
+  border-color: purple;
+  border-style: groove;
+  background-color: black;
+  color: pink;
+  transition: opacity 0.15s;
+}
+
+.update-note-btn:hover {
+  opacity: 0.8;
+}
+
+.update-note-btn:active {
+  opacity: 0.6;
+}
+
+body {
+  background-color: black;
+}
+
+.h1 {
+  color: pink;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 60px;
+
+}
+
+.h2 {
+  color: purple;
+  font-size: 20px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+.h3 {
+  color: purple;
+  font-size: 20px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+.h4 {
+  color: purple;
+  font-size: 20px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+@media (max-width:600px) {
+  .edit-cont {
+    width: 95%;
+    padding: 15px;
+  }
+}

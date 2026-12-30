@@ -1,0 +1,133 @@
+.input-cont {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  border-style: groove;
+  border-radius: 20px;
+  box-sizing: border-box;
+  width: 700px;
+  margin: 20px auto;
+  padding: 30px;
+  border-color: purple;
+  background-color: black;
+  width: 90%;
+  max-width: 600px;
+
+
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+}
+
+.h2 {
+  color: pink;
+  font-family: 'Courier New', Courier, monospace;
+
+}
+
+.h3 {
+  color: purple;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 20px;
+
+}
+
+.h4,
+.h5 {
+  color: purple;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 20px;
+}
+
+.title-cont {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  gap: 10px;
+}
+
+.des-cont {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  gap: 10px;
+}
+
+.category-cont {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  gap: 30px;
+}
+
+.title-input {
+  height: 40px;
+  width: 100%;
+  background-color: black;
+  border-color: palevioletred;
+  border-style: dotted;
+  color: cadetblue;
+  font-size: 16px;
+  font-family: cursive;
+
+}
+
+.title-input::placeholder {
+  color: bisque;
+  ;
+}
+
+.note-input::placeholder {
+  color: bisque;
+}
+
+.note-input {
+  height: 150px;
+  width: 100%;
+  background-color: black;
+  border-color: palevioletred;
+  border-style: dashed;
+  color: cadetblue;
+  font-size: 16px;
+  font-family: cursive;
+}
+
+.category-input {
+  height: 40px;
+  width: 90%;
+  background-color: black;
+  border-color: palevioletred;
+  border-style: dotted;
+  color: pink;
+  font-size: 16px;
+  font-family: cursive;
+}
+
+.add-note-btn {
+  height: 40px;
+  background-color: black;
+  border-style: groove;
+  color: palevioletred;
+  border-color: purple;
+  border-radius: 20px;
+  font-family: cursive;
+
+}
+
+@media (max-width:600px) {
+  .edit-cont {
+    width: 95%;
+    padding: 15px;
+  }
+}

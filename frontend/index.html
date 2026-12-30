@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Notes App</title>
+  <link rel="stylesheet" href="styles/header.css">
+  <link rel="stylesheet" href="styles/sidebar.css">
+  <link rel="stylesheet" href="styles/notes.css">
+</head>
+
+<body>
+  <div class="main-cont">
+
+    <div class="header">
+      <div class="top">
+
+        <h1 class="h1">Welcome to My Notes App</h1>
+      </div>
+      <div class="middle">
+
+
+        <input type="text" placeholder="Search your note" class="search-note-input">
+        <button class="search-note-btn">Search</button>
+      </div>
+      <div class="bottom">
+
+        <select id="sortNotes" class="sort">
+          <option value="">Sort Notes</option>
+          <option value="-1">Newest First</option>
+          <option value="1">Oldest First</option>
+        </select>
+      </div>
+    </div>
+    <div class="sidebar">
+
+      <div class="sidebar-link  allNotes">
+
+        <button id="showALLNotes" class="showALLNotes">All Notes</button>
+      </div>
+      <div class="sidebar-link">
+
+        <button onclick="window.location.href='addNote.html'" class="add">+
+          <div class="tooltip">ADD Your Note</div>
+        </button>
+      </div>
+      <div class="sidebar-link">
+
+        <select class="filter-category">
+          <option value="">All Categories</option>
+          <option value="Study">Study</option>
+          <option value="Personal">Personal</option>
+          <option value="Work">Work</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+      <div class="sidebar-link">
+
+        <button id="showFav">
+          Fav
+        </button>
+      </div>
+    </div>
+    <div class="notes-grid">
+      <div>
+
+
+
+        <div class="notesContainer">
+          <div class="showEmpty" style="display: none; ">
+            <p>No Notes Found</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
